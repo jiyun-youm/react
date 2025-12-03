@@ -1,25 +1,22 @@
-import logo from './logo.svg';
-import './App.css';
+import IterationComponent from "./component/IterationComponent";
+import IterationComponent2 from "./component/IterationComponent2";
+import IterationComponentQ from "./component/IterationComponentQ"; 
+import IterationComponentQ2 from "./component/IterationComponentQ2";
+function App(){
+    return (
+        <>
+            <h3> 컴포넌트 반복</h3>
+            <IterationComponent/>
+            <hr/>
+            <h3>할일 목록만들기</h3>
+            <IterationComponent2/>
+            <h3>실습:이미지 데이터 반복해보기</h3>
+            <IterationComponentQ/>
+            <h3>실습</h3>
+            <IterationComponentQ2/>
 
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
-  );
+        </>
+    )
 }
 
 export default App;
